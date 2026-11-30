@@ -19,7 +19,38 @@ export function initialiserCatalogue() {
   }
 
   const selecteur = document.querySelector("#campus");
-  selecteur.addEventListener("change", afficherAnnonces);
+  selecteur.addEventListener("change", () => {
+    synchroniserMarqueursCampus(selecteur.value);
+    afficherAnnonces();
+  });
+
+  for (const marqueur of document.querySelectorAll(".marqueur-campus")) {
+    marqueur.addEventListener("click", () => {
+      selecteur.value = marqueur.dataset.campusId;
+      synchroniserMarqueursCampus(selecteur.value);
+      afficherAnnonces();
+    });
+  }
+
+  document.querySelector("#btn-tous-campus")?.addEventListener("click", () => {
+    selecteur.value = "";
+    synchroniserMarqueursCampus("");
+    afficherAnnonces();
+  });
+
+  const boutonCarte = document.querySelector("#btn-carte-campus");
+  boutonCarte?.addEventListener("click", () => {
+    const catalogue = document.querySelector("#catalogue-avec-carte");
+    const carteVisible = boutonCarte.getAttribute("aria-pressed") !== "true";
+
+    boutonCarte.setAttribute("aria-pressed", String(carteVisible));
+    boutonCarte.classList.toggle("actif", carteVisible);
+    boutonCarte.innerHTML = `<span aria-hidden="true">▦</span> Carte ${
+      carteVisible ? "activée" : "désactivée"
+    }`;
+    catalogue.classList.toggle("sans-carte", !carteVisible);
+  });
+
   initialise = true;
 }
 
@@ -39,6 +70,7 @@ export function mettreAJourCatalogue({ campus, livres, annonces }) {
   selecteur.value = campusExiste ? selectionPrecedente : "";
   selecteur.disabled = false;
 
+  synchroniserMarqueursCampus(selecteur.value);
   afficherAnnonces();
 }
 
@@ -241,4 +273,16 @@ function creerGalerieAnnonce(photos, titreLivre) {
 
   afficherPhoto();
   return galerie;
+}
+
+function synchroniserMarqueursCampus(campusId) {
+  for (const marqueur of document.querySelectorAll(".marqueur-campus")) {
+    marqueur.setAttribute(
+      "aria-pressed",
+      String(marqueur.dataset.campusId === campusId),
+    );
+  }
+
+  const boutonTous = document.querySelector("#btn-tous-campus");
+  boutonTous?.setAttribute("aria-pressed", String(campusId === ""));
 }

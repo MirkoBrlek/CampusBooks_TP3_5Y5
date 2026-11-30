@@ -75,6 +75,48 @@
       "auteur": "Carole Wade, Carol Tavris",
       "edition": "5e édition",
       "couverture": "images/annonces/psychologie-couverture.jpg"
+    },
+    {
+      "isbn": "9782761398466",
+      "titre": "Biologie cellulaire",
+      "auteur": "Éric Bergeron",
+      "edition": "4e édition",
+      "couverture": "images/annonces/biologie-cellulaire-couverture.png"
+    },
+    {
+      "isbn": "9782761398473",
+      "titre": "Économie internationale",
+      "auteur": "Philippe Lavigne",
+      "edition": "6e édition",
+      "couverture": "images/annonces/economie-internationale-couverture.png"
+    },
+    {
+      "isbn": "9782761398480",
+      "titre": "Statistiques appliquées",
+      "auteur": "Julie Tremblay",
+      "edition": "3e édition",
+      "couverture": "images/annonces/stats-appliquees-couverture.png"
+    },
+    {
+      "isbn": "9782761398497",
+      "titre": "Histoire du Québec",
+      "auteur": "Martin Roy",
+      "edition": "5e édition",
+      "couverture": "images/annonces/histoire-du-quebec.png"
+    },
+    {
+      "isbn": "9782761398503",
+      "titre": "Droit des affaires",
+      "auteur": "Nathalie Fournier",
+      "edition": "7e édition",
+      "couverture": "images/annonces/droite-des-affaires-couverture.png"
+    },
+    {
+      "isbn": "9782761398510",
+      "titre": "Électronique numérique",
+      "auteur": "Claude Leblanc",
+      "edition": "4e édition",
+      "couverture": "images/annonces/electronique-numerique.png"
     }
   ],
   "annonces": [
@@ -133,6 +175,90 @@
       "pointRemise": "Student Lounge — Rez-de-chaussée",
       "photoNom": "psychologie-couverture.jpg",
       "estDisponible": false
+    },
+    {
+      "id": "annonce-005",
+      "isbn": "9782761398466",
+      "titre": "Biologie cellulaire",
+      "auteur": "Éric Bergeron",
+      "vendeurId": "user-001",
+      "campusId": "edouard-montpetit",
+      "prix": 42.00,
+      "etat": "TRES_BON",
+      "description": "Notes légères au crayon dans les premiers chapitres. Toutes les illustrations sont intactes.",
+      "pointRemise": "Bibliothèque — Étage sciences",
+      "photoNom": "biologie-cellulaire-couverture.png",
+      "estDisponible": true
+    },
+    {
+      "id": "annonce-006",
+      "isbn": "9782761398473",
+      "titre": "Économie internationale",
+      "auteur": "Philippe Lavigne",
+      "vendeurId": "user-003",
+      "campusId": "udes-longueuil",
+      "prix": 36.50,
+      "etat": "BON",
+      "description": "Exemplaire complet avec quelques surlignages mineurs. Aucun exercice manquant.",
+      "pointRemise": "Atrium — Pavillon principal",
+      "photoNom": "economie-internationale-couverture.png",
+      "estDisponible": true
+    },
+    {
+      "id": "annonce-007",
+      "isbn": "9782761398480",
+      "titre": "Statistiques appliquées",
+      "auteur": "Julie Tremblay",
+      "vendeurId": "user-002",
+      "campusId": "uqam-longueuil",
+      "prix": 31.00,
+      "etat": "TRES_BON",
+      "description": "Manuel utilisé pendant une session seulement. Propre et prêt pour la remise.",
+      "pointRemise": "Hall principal — Entrée B",
+      "photoNom": "stats-appliquees-couverture.png",
+      "estDisponible": true
+    },
+    {
+      "id": "annonce-008",
+      "isbn": "9782761398497",
+      "titre": "Histoire du Québec",
+      "auteur": "Martin Roy",
+      "vendeurId": "user-001",
+      "campusId": "champlain-saint-lambert",
+      "prix": 27.50,
+      "etat": "BON",
+      "description": "Quelques notes de cours à la fin du volume, couvertures en excellent état.",
+      "pointRemise": "Student Lounge — Rez-de-chaussée",
+      "photoNom": "histoire-du-quebec.png",
+      "estDisponible": true
+    },
+    {
+      "id": "annonce-009",
+      "isbn": "9782761398503",
+      "titre": "Droit des affaires",
+      "auteur": "Nathalie Fournier",
+      "vendeurId": "user-003",
+      "campusId": "udes-longueuil",
+      "prix": 44.00,
+      "etat": "NEUF",
+      "description": "Exemplaire neuf, acheté pour un cours mais jamais utilisé.",
+      "pointRemise": "Bibliothèque — Comptoir de prêt",
+      "photoNom": "droite-des-affaires-couverture.png",
+      "estDisponible": true
+    },
+    {
+      "id": "annonce-010",
+      "isbn": "9782761398510",
+      "titre": "Électronique numérique",
+      "auteur": "Claude Leblanc",
+      "vendeurId": "user-002",
+      "campusId": "edouard-montpetit",
+      "prix": 39.00,
+      "etat": "TRES_BON",
+      "description": "Manuel propre avec quelques exemples corrigés au crayon. Aucun déchirement.",
+      "pointRemise": "Cafétéria principale — Bloc B",
+      "photoNom": "electronique-numerique.png",
+      "estDisponible": true
     }
   ],
   "transactions": [],

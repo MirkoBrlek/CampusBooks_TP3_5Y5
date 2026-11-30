@@ -46,6 +46,48 @@
       "auteur": "Gilles Charron, Pierre Parent",
       "edition": "9e édition",
       "couverture": "images/annonces/calcul-couverture.jpg"
+    },
+    {
+      "isbn": "9782761398466",
+      "titre": "Biologie cellulaire",
+      "auteur": "Éric Bergeron",
+      "edition": "4e édition",
+      "couverture": "images/annonces/biologie-cellulaire-couverture.png"
+    },
+    {
+      "isbn": "9782761398473",
+      "titre": "Économie internationale",
+      "auteur": "Philippe Lavigne",
+      "edition": "6e édition",
+      "couverture": "images/annonces/economie-internationale-couverture.png"
+    },
+    {
+      "isbn": "9782761398480",
+      "titre": "Statistiques appliquées",
+      "auteur": "Julie Tremblay",
+      "edition": "3e édition",
+      "couverture": "images/annonces/stats-appliquees-couverture.png"
+    },
+    {
+      "isbn": "9782761398497",
+      "titre": "Histoire du Québec",
+      "auteur": "Martin Roy",
+      "edition": "5e édition",
+      "couverture": "images/annonces/histoire-du-quebec.png"
+    },
+    {
+      "isbn": "9782761398503",
+      "titre": "Droit des affaires",
+      "auteur": "Nathalie Fournier",
+      "edition": "7e édition",
+      "couverture": "images/annonces/droite-des-affaires-couverture.png"
+    },
+    {
+      "isbn": "9782761398510",
+      "titre": "Électronique numérique",
+      "auteur": "Claude Leblanc",
+      "edition": "4e édition",
+      "couverture": "images/annonces/electronique-numerique.png"
     }
   ],
   "annonces": [
@@ -89,6 +131,34 @@
       "description": "Annonce située à l'Université de Sherbrooke, invisible pour un étudiant d'Édouard-Montpetit.",
       "pointRemise": "Atrium UdeS",
       "photoNom": "calcul-couverture.jpg",
+      "estDisponible": true
+    },
+    {
+      "id": "annonce-err-04",
+      "isbn": "9782761398466",
+      "titre": "Biologie cellulaire",
+      "auteur": "Éric Bergeron",
+      "vendeurId": "user-err-01",
+      "campusId": "edouard-montpetit",
+      "prix": 42.00,
+      "etat": "BON",
+      "description": "Annonce de test pour la nouvelle couverture Biologie cellulaire.",
+      "pointRemise": "Cafétéria — Bloc A",
+      "photoNom": "biologie-cellulaire-couverture.png",
+      "estDisponible": true
+    },
+    {
+      "id": "annonce-err-05",
+      "isbn": "9782761398510",
+      "titre": "Électronique numérique",
+      "auteur": "Claude Leblanc",
+      "vendeurId": "user-err-02",
+      "campusId": "udes-longueuil",
+      "prix": 39.00,
+      "etat": "TRES_BON",
+      "description": "Manuel propre disponible à l'Université de Sherbrooke.",
+      "pointRemise": "Atrium UdeS",
+      "photoNom": "electronique-numerique.png",
       "estDisponible": true
     }
   ],
