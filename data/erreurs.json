@@ -2,19 +2,23 @@
   "campus": [
     {
       "id": "edouard-montpetit",
-      "nom": "Cégep Édouard-Montpetit"
+      "nom": "Cégep Édouard-Montpetit",
+      "domaines": ["cegepmontpetit.ca"]
     },
     {
       "id": "uqam-longueuil",
-      "nom": "UQAM — Campus de Longueuil"
+      "nom": "UQAM — Campus de Longueuil",
+      "domaines": ["uqam.ca"]
     },
     {
       "id": "udes-longueuil",
-      "nom": "Université de Sherbrooke — Campus de Longueuil"
+      "nom": "Université de Sherbrooke — Campus de Longueuil",
+      "domaines": ["usherbrooke.ca"]
     },
     {
       "id": "champlain-saint-lambert",
-      "nom": "Champlain College Saint-Lambert"
+      "nom": "Champlain College Saint-Lambert",
+      "domaines": ["champlaincollege.qc.ca"]
     }
   ],
   "utilisateurs": [

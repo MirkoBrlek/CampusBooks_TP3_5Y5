@@ -131,6 +131,18 @@ function estCourrielAcademiqueValide(courriel) {
   return domaine.endsWith(".ca") && /(cegep|college|univ|etu\.)/.test(domaine);
 }
 
+// AJOUT (1/2) — Isolation multi-organisation :
+// le domaine du courriel doit appartenir au campus choisi (champ "domaines" du JSON).
+function courrielCorrespondAuCampus(courriel, campus) {
+  const domainesDuCampus = campus.domaines;
+  if (!Array.isArray(domainesDuCampus) || domainesDuCampus.length === 0) {
+    return true; // aucun domaine défini dans le JSON pour ce campus : on ne bloque pas
+  }
+
+  const domaine = courriel.split("@")[1].toLowerCase();
+  return domainesDuCampus.some((d) => domaine === d || domaine.endsWith("." + d));
+}
+
 function verifierExigencesMotDePasse(motDePasse) {
   const manquantes = [];
 
@@ -265,6 +277,17 @@ function traiterInscription(evenement) {
     afficherErreurChamp(
       "campus",
       "Veuillez sélectionner votre établissement dans la zone pilote de Longueuil.",
+    );
+    formulaireValide = false;
+  } else if (
+    // AJOUT (2/2) — on ne compare que si le courriel est un courriel académique valide,
+    // pour ne pas afficher deux erreurs à la fois (ex. TC-164-03 avec @gmail.com).
+    estCourrielAcademiqueValide(courriel) &&
+    !courrielCorrespondAuCampus(courriel, campusTrouve)
+  ) {
+    afficherErreurChamp(
+      "campus",
+      "Ce courriel n'appartient pas au campus choisi.",
     );
     formulaireValide = false;
   }
