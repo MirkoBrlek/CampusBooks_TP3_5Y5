@@ -277,12 +277,29 @@ function creerGalerieAnnonce(photos, titreLivre) {
 
 function synchroniserMarqueursCampus(campusId) {
   for (const marqueur of document.querySelectorAll(".marqueur-campus")) {
-    marqueur.setAttribute(
-      "aria-pressed",
-      String(marqueur.dataset.campusId === campusId),
-    );
+    const idCampus = marqueur.dataset.campusId;
+    const nombreLivres = etatCourant.annonces.filter(
+      (annonce) =>
+        annonce.estDisponible === true && annonce.campusId === idCampus,
+    ).length;
+
+    marqueur.setAttribute("aria-pressed", String(idCampus === campusId));
+
+    const etiquette = marqueur.querySelector(".etiquette-campus");
+    if (etiquette) {
+      const nomCampus = etiquette.dataset.nomCampus ?? etiquette.textContent.trim();
+      etiquette.dataset.nomCampus = nomCampus;
+      etiquette.textContent = `${nomCampus} (${nombreLivres})`;
+    }
   }
+
+  const nombreTotal = etatCourant.annonces.filter(
+    (annonce) => annonce.estDisponible === true,
+  ).length;
 
   const boutonTous = document.querySelector("#btn-tous-campus");
   boutonTous?.setAttribute("aria-pressed", String(campusId === ""));
+  if (boutonTous) {
+    boutonTous.textContent = `Tous les campus (${nombreTotal})`;
+  }
 }

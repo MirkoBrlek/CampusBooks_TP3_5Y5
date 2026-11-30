@@ -106,7 +106,7 @@ body {
 }
 
 .conteneur {
-  width: min(1200px, calc(100% - 2rem));
+  width: min(1500px, calc(100% - 2rem));
   margin-inline: auto;
 }
 
@@ -1389,7 +1389,7 @@ footer .marque-logo {
 
 .catalogue-avec-carte {
   display: grid;
-  grid-template-columns: minmax(330px, 0.9fr) minmax(0, 1.1fr);
+  grid-template-columns: minmax(420px, 1.25fr) minmax(0, 0.75fr);
   align-items: start;
   gap: 1.25rem;
 }
