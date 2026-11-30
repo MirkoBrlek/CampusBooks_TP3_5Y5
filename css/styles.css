@@ -803,6 +803,21 @@ footer .marque-logo {
   font-weight: 700;
 }
 
+/* Champ en erreur : bordure et halo rouges */
+#form-inscription [aria-invalid="true"] {
+  border-color: #c62828;
+  box-shadow: 0 0 0 3px rgba(198, 40, 40, 0.18);
+}
+
+/* Message d'erreur sous le champ : rouge, avec une icône pour ne pas dépendre de la couleur seule */
+#form-inscription [id^="erreur-inscription-"]:not(:empty) {
+  color: #c62828;
+  font-weight: 600;
+}
+#form-inscription [id^="erreur-inscription-"]:not(:empty)::before {
+  content: "⚠ ";
+}
+
 .apercu-photo {
   display: flex;
   align-items: center;
