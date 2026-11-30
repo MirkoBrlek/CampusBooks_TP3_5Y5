@@ -101,9 +101,30 @@ function afficherAnnonces() {
   grille.replaceChildren();
 
   if (annoncesVisibles.length === 0) {
-    message.textContent = campusChoisi
-      ? "Aucune offre n’est disponible pour ce campus."
-      : "Aucune annonce n’est disponible pour le moment.";
+    if (campusChoisi) {
+      const nomCampus = campusParId.get(campusChoisi)?.nom ?? "ce campus";
+      message.textContent = `Aucune offre n’est disponible pour ${nomCampus}.`;
+
+      const etatVide = document.createElement("div");
+      etatVide.className = "etat-liste-vide";
+      etatVide.innerHTML = `
+        <span class="icone-liste-vide" aria-hidden="true">0</span>
+        <h2>Aucun livre disponible</h2>
+        <p>Il n’y a actuellement aucune offre pour ${nomCampus}.</p>
+      `;
+      grille.append(etatVide);
+    } else {
+      message.textContent = "Aucune annonce n’est disponible pour le moment.";
+
+      const etatVide = document.createElement("div");
+      etatVide.className = "etat-liste-vide";
+      etatVide.innerHTML = `
+        <span class="icone-liste-vide" aria-hidden="true">0</span>
+        <h2>Aucun livre disponible</h2>
+        <p>Aucune annonce n’est disponible pour le moment.</p>
+      `;
+      grille.append(etatVide);
+    }
     return;
   }
 

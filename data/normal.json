@@ -216,7 +216,7 @@
       "description": "Manuel utilisé pendant une session seulement. Propre et prêt pour la remise.",
       "pointRemise": "Hall principal — Entrée B",
       "photoNom": "stats-appliquees-couverture.png",
-      "estDisponible": true
+      "estDisponible": false
     },
     {
       "id": "annonce-008",

@@ -160,6 +160,20 @@
       "pointRemise": "Atrium UdeS",
       "photoNom": "electronique-numerique.png",
       "estDisponible": true
+    },
+    {
+      "id": "annonce-err-06",
+      "isbn": "9782761398497",
+      "titre": "Histoire du Québec — LIVRE INVISIBLE (test)",
+      "auteur": "Martin Roy",
+      "vendeurId": "user-err-02",
+      "campusId": "uqam-longueuil",
+      "prix": 25.00,
+      "etat": "BON",
+      "description": "TEST ERREUR — Cette annonce ne doit pas apparaître dans la liste parce que le livre n’est plus disponible.",
+      "pointRemise": "Annonce inexistante — Test filtrage",
+      "photoNom": "histoire-du-quebec.png",
+      "estDisponible": false
     }
   ],
   "transactions": [
