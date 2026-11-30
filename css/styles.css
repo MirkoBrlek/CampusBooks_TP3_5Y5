@@ -1266,13 +1266,11 @@ footer .marque-logo {
   }
 
   .carte-campus {
-    position: relative;
-    top: auto;
+    display: none !important;
   }
 
-  .plan-longueuil {
-    min-height: 280px;
-    aspect-ratio: 900 / 520;
+  .catalogue-avec-carte .grille-annonces-avec-carte {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
   }
 }
 
@@ -1286,6 +1284,9 @@ footer .marque-logo {
   border-radius: 1.25rem;
   background: var(--verre-clair);
   box-shadow: var(--ombre-verre);
+  position: sticky;
+  top: 6.5rem;
+  margin-top: 0;
 }
 
 .plan-longueuil {
@@ -1384,27 +1385,65 @@ footer .marque-logo {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.58rem 0.85rem;
-  border: 1px solid var(--bordure-douce);
+  min-height: 42px;
+  padding: 0.58rem 0.95rem;
+  border: 1px solid color-mix(in srgb, var(--color-4) 32%, transparent);
   border-radius: 999px;
-  background: var(--verre-champ);
-  color: var(--texte-principal);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.92),
+    color-mix(in srgb, var(--color-6) 14%, #ffffff)
+  );
+  color: var(--color-4);
   font: inherit;
-  font-size: 0.88rem;
-  font-weight: 800;
+  font-size: 0.93rem;
+  font-weight: 700;
   cursor: pointer;
-  box-shadow: var(--ombre-verre);
+  white-space: nowrap;
+  box-shadow:
+    0 4px 12px color-mix(in srgb, var(--color-4) 10%, transparent),
+    inset 0 1px 0 #ffffff;
+  transition:
+    transform 0.16s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+}
+
+.bouton-carte:hover {
+  transform: translateY(-1px);
+  border-color: var(--color-4);
+  box-shadow:
+    0 8px 20px -4px color-mix(in srgb, var(--color-4) 38%, transparent),
+    inset 0 1px 0 #ffffff;
 }
 
 .bouton-carte.actif {
-  border-color: var(--color-3);
-  background: var(--color-3);
+  border-color: transparent;
+  background: linear-gradient(
+    135deg,
+    var(--color-4) 0%,
+    var(--color-3) 55%,
+    var(--color-8) 100%
+  );
   color: #ffffff;
+  box-shadow:
+    var(--halo-accent),
+    inset 0 1px 1px rgba(255, 255, 255, 0.45);
+}
+
+.bouton-carte.actif:hover {
+  filter: brightness(1.06);
+  box-shadow:
+    0 12px 26px -4px color-mix(in srgb, var(--color-4) 42%, transparent),
+    0 0 18px color-mix(in srgb, var(--color-11) 45%, transparent);
 }
 
 .catalogue-avec-carte {
   display: grid;
-  grid-template-columns: minmax(420px, 1.25fr) minmax(0, 0.75fr);
+  grid-template-columns: minmax(420px, 1.25fr) minmax(360px, 0.75fr);
   align-items: start;
   gap: 1.25rem;
 }
@@ -1418,74 +1457,5 @@ footer .marque-logo {
 }
 
 .catalogue-avec-carte .grille-annonces-avec-carte {
-  min-height: 360px;
-  padding: 1rem;
-  border: 1px solid var(--bordure-verre);
-  border-radius: 1.25rem;
-  background:
-    linear-gradient(
-      145deg,
-      rgba(255, 255, 255, 0.72),
-      color-mix(in srgb, var(--color-1) 38%, rgba(255, 255, 255, 0.82))
-    );
-  backdrop-filter: var(--flou-verre);
-  -webkit-backdrop-filter: var(--flou-verre);
-  box-shadow: var(--ombre-verre);
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
-}
-
-.carte-campus {
-  position: sticky;
-  top: 6.5rem;
-  margin-top: 0;
-  overflow: hidden;
-}
-
-.etat-liste-vide {
-  grid-column: 1 / -1;
-  min-height: 300px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  align-self: stretch;
-  padding: 2rem;
-  border: 1px dashed
-    color-mix(in srgb, var(--color-6) 55%, rgba(255, 255, 255, 0.9));
-  border-radius: 1rem;
-  background:
-    radial-gradient(
-      circle at 50% 30%,
-      color-mix(in srgb, var(--color-11) 28%, transparent),
-      transparent 55%
-    ),
-    rgba(255, 255, 255, 0.54);
-  text-align: center;
-}
-
-.icone-liste-vide {
-  width: 58px;
-  height: 58px;
-  display: grid;
-  place-items: center;
-  margin-bottom: 0.75rem;
-  border: 1px solid var(--bordure-verre);
-  border-radius: 50%;
-  background: var(--color-3);
-  color: #ffffff;
-  font-size: 1.15rem;
-  font-weight: 850;
-  box-shadow: var(--halo-accent);
-}
-
-.etat-liste-vide h2 {
-  margin: 0;
-  color: var(--color-9);
-  font-size: 1.25rem;
-}
-
-.etat-liste-vide p {
-  max-width: 320px;
-  margin: 0.45rem 0 0;
-  color: var(--texte-secondaire);
 }

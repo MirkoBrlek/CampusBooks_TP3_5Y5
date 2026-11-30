@@ -45,6 +45,7 @@ export function initialiserCatalogue() {
 
     boutonCarte.setAttribute("aria-pressed", String(carteVisible));
     boutonCarte.classList.toggle("actif", carteVisible);
+    boutonCarte.classList.remove("bouton-primaire", "bouton-secondaire");
     boutonCarte.innerHTML = `<span aria-hidden="true">▦</span> Carte ${
       carteVisible ? "activée" : "désactivée"
     }`;
