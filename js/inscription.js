@@ -295,8 +295,15 @@ function traiterInscription(evenement) {
   if (!formulaireValide) {
     zoneResultat.hidden = false;
     zoneResultat.className = "alerte alerte-erreur";
-    zoneResultat.textContent =
-      "Le compte n'a pas été créé. Corrigez les exigences indiquées sous les champs en rouge.";
+    zoneResultat.textContent ="Le compte n'a pas été créé. Corrigez les exigences indiquées sous les champs en rouge.";
+
+    const premierChampEnErreur = document.querySelector(
+      '#form-inscription [aria-invalid="true"]',
+    );
+    
+    if (premierChampEnErreur) {
+      premierChampEnErreur.focus();
+    }
     return;
   }
 
