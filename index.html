@@ -98,10 +98,74 @@
               <option value="">Tous les campus</option>
             </select>
           </div>
+
+          <button
+            type="button"
+            id="btn-carte-campus"
+            class="bouton-carte actif"
+            aria-pressed="true"
+            aria-controls="carte-campus"
+          >
+            <span aria-hidden="true">▦</span>
+            Carte activée
+          </button>
         </div>
 
         <p id="message-catalogue" role="status">Chargement des annonces…</p>
-        <div id="annonces" class="grille-annonces" aria-label="Annonces"></div>
+
+        <div id="catalogue-avec-carte" class="catalogue-avec-carte">
+          <aside id="carte-campus" class="carte-campus" aria-label="Carte des campus de Longueuil">
+            <div class="plan-longueuil">
+              <svg
+                class="fond-carte"
+                viewBox="0 0 900 520"
+                role="img"
+                aria-label="Plan stylisé de la ville de Longueuil"
+                preserveAspectRatio="xMidYMid slice"
+              >
+                <rect width="900" height="520" fill="#dbeafa" />
+                <path d="M0 0H900V150C760 170 620 130 490 155C350 182 185 155 0 190Z" fill="#c6ddf5" />
+                <path d="M0 190C185 155 350 182 490 155C620 130 760 170 900 150V520H0Z" fill="#eef4e8" />
+                <path d="M0 220C220 205 390 240 550 215C700 192 790 205 900 190" fill="none" stroke="#ffffff" stroke-width="18" />
+                <path d="M0 220C220 205 390 240 550 215C700 192 790 205 900 190" fill="none" stroke="#aeb7c6" stroke-width="3" />
+                <path d="M250 190C230 290 275 390 335 520M540 170C520 270 555 390 610 520M660 190C640 290 670 400 710 520" fill="none" stroke="#ffffff" stroke-width="13" />
+                <path d="M250 190C230 290 275 390 335 520M540 170C520 270 555 390 610 520M660 190C640 290 670 400 710 520" fill="none" stroke="#bdc5cc" stroke-width="2" />
+                <path d="M90 300C260 280 450 330 820 280" fill="none" stroke="#ffffff" stroke-width="16" />
+                <path d="M90 300C260 280 450 330 820 280" fill="none" stroke="#bdc5cc" stroke-width="2" />
+                <path d="M105 430C310 390 520 420 800 370" fill="none" stroke="#ffffff" stroke-width="12" />
+                <path d="M105 430C310 390 520 420 800 370" fill="none" stroke="#bdc5cc" stroke-width="2" />
+                <g fill="#83b66e" opacity="0.9">
+                  <circle cx="390" cy="285" r="24" /><circle cx="430" cy="315" r="18" /><circle cx="720" cy="430" r="28" /><circle cx="160" cy="350" r="20" /><circle cx="580" cy="250" r="16" />
+                </g>
+                <text x="38" y="110" fill="#52799c" font-size="28" font-weight="700">Saint-Laurent</text>
+                <text x="28" y="495" fill="#5d7350" font-size="24" font-weight="700">Longueuil</text>
+              </svg>
+
+              <button type="button" class="marqueur-campus" data-campus-id="edouard-montpetit" style="--x: 37%; --y: 68%" aria-pressed="false">
+                <span class="point-campus" aria-hidden="true"></span>
+                <span class="etiquette-campus">Cégep É.-Montpetit</span>
+              </button>
+              <button type="button" class="marqueur-campus" data-campus-id="uqam-longueuil" style="--x: 43%; --y: 48%" aria-pressed="false">
+                <span class="point-campus" aria-hidden="true"></span>
+                <span class="etiquette-campus">UQAM — Longueuil</span>
+              </button>
+              <button type="button" class="marqueur-campus" data-campus-id="udes-longueuil" style="--x: 69%; --y: 41%" aria-pressed="false">
+                <span class="point-campus" aria-hidden="true"></span>
+                <span class="etiquette-campus">Université de Sherbrooke</span>
+              </button>
+              <button type="button" class="marqueur-campus" data-campus-id="champlain-saint-lambert" style="--x: 18%; --y: 78%" aria-pressed="false">
+                <span class="point-campus" aria-hidden="true"></span>
+                <span class="etiquette-campus">Champlain Saint-Lambert</span>
+              </button>
+
+              <button type="button" class="bouton-tous-campuses" id="btn-tous-campus" aria-pressed="true">
+                Tous les campus
+              </button>
+            </div>
+          </aside>
+
+          <div id="annonces" class="grille-annonces grille-annonces-avec-carte" aria-label="Annonces"></div>
+        </div>
       </section>
 
       <!-- US #164 — Inscription utilisateur (Becy) -->
