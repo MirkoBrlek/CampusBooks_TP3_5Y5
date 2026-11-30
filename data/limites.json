@@ -146,7 +146,7 @@
       "description": "Exemplaire neuf utilisé pour tester le prix maximal accepté.",
       "pointRemise": "Accueil UQAM",
       "photoNom": "biologie-cellulaire-couverture.png",
-      "estDisponible": true
+      "estDisponible": false
     },
     {
       "id": "annonce-lim-04",
@@ -160,7 +160,7 @@
       "description": "Exemplaire destiné au test du prix minimal autorisé.",
       "pointRemise": "Réception Champlain",
       "photoNom": "economie-internationale-couverture.png",
-      "estDisponible": true
+      "estDisponible": false
     },
     {
       "id": "annonce-lim-05",
@@ -188,7 +188,7 @@
       "description": "Édition très propre, utilisée pour une seule session.",
       "pointRemise": "Atrium UQAM",
       "photoNom": "histoire-du-quebec.png",
-      "estDisponible": true
+      "estDisponible": false
     },
     {
       "id": "annonce-lim-07",
@@ -202,7 +202,7 @@
       "description": "Exemplaire neuf pour le test des montants élevés.",
       "pointRemise": "Bibliothèque Champlain",
       "photoNom": "droite-des-affaires-couverture.png",
-      "estDisponible": true
+      "estDisponible": false
     },
     {
       "id": "annonce-lim-08",
