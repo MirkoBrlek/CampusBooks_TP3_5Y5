@@ -1265,7 +1265,8 @@ footer .marque-logo {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .carte-campus {
+  .carte-campus,
+  #btn-carte-campus {
     display: none !important;
   }
 
