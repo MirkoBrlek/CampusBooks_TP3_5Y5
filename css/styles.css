@@ -1262,7 +1262,9 @@ footer .marque-logo {
 
   .catalogue-avec-carte,
   .catalogue-avec-carte.sans-carte {
-    grid-template-columns: minmax(0, 1fr);
+    display: block;
+    grid-template-columns: none;
+    gap: normal;
   }
 
   .carte-campus,
